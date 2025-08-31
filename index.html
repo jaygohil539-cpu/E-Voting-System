@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Voting System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Animation -->
+  <canvas id="particles"></canvas>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <div class="logo">🗳 E-Voting</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#vote">Vote</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="glass fade-in">
+    <h1>Welcome to the E-Voting System</h1>
+    <p>Secure • Transparent • Digital Democracy</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="glass fade-in">
+    <h2>About E-Voting</h2>
+    <p>
+      Our E-Voting system ensures <b>security</b>, <b>transparency</b>, and <b>real-time results</b>.
+      It demonstrates how technology can empower democracy with digital solutions.
+    </p>
+  </section>
+
+  <!-- Voting Section -->
+  <section id="vote" class="glass fade-in">
+    <h2>Cast Your Vote</h2>
+    <form id="voteForm">
+      <label><input type="radio" name="candidate" value="Alice"> Alice (Party A)</label><br>
+      <label><input type="radio" name="candidate" value="Bob"> Bob (Party B)</label><br>
+      <label><input type="radio" name="candidate" value="Charlie"> Charlie (Party C)</label><br><br>
+      <button type="submit" class="btn">Submit Vote</button>
+    </form>
+    <p id="voteMsg"></p>
+  </section>
+
+  <!-- Results Section -->
+  <section id="results" class="glass fade-in">
+    <h2>Live Results</h2>
+    <div class="bar-container">
+      <p>Alice</p>
+      <div class="bar"><div class="fill" id="aliceBar"></div></div>
+
+      <p>Bob</p>
+      <div class="bar"><div class="fill" id="bobBar"></div></div>
+
+      <p>Charlie</p>
+      <div class="bar"><div class="fill" id="charlieBar"></div></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="glass fade-in">
+    <h2>Contact Us</h2>
+    <p>Email: support@evoting.com</p>
+    <p>Phone: +91 9876543210</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 E-Voting System | Designed with ❤ by Jay 🚀</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
